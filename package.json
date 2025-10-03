@@ -5,19 +5,52 @@
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-community/datetimepicker": "^8.4.5",
+    "@react-navigation/bottom-tabs": "^7.4.7",
+    "@react-navigation/native": "^7.1.17",
+    "@react-navigation/native-stack": "^7.3.26",
     "expo": "~54.0.12",
+    "expo-notifications": "^0.32.12",
+    "expo-permissions": "^14.4.0",
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
-    "react-native": "0.81.4"
+    "react-native": "0.81.4",
+    "react-native-modal-datetime-picker": "^18.0.0",
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-screens": "^4.16.0",
+    "styled-components": "^6.1.19",
+    "zustand": "^5.0.8"
   },
   "devDependencies": {
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^13.3.3",
     "@types/react": "~19.1.0",
+    "jest": "^30.2.0",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "jest": {
+    "preset": "react-native",
+    "setupFilesAfterEnv": [
+      "<rootDir>/jest.setup.js"
+    ],
+    "testEnvironment": "jsdom",
+    "transformIgnorePatterns": [
+      "node_modules/(?!(jest-)?react-native|@react-native|@react-navigation|@react-native-community|@react-native-picker|@react-native-async-storage|@react-native-firebase|@react-native-masked-view|@react-native-segmented-control|@react-native-clipboard|@react-native-safe-area-context|@react-native-status-bar|@react-native-vector-icons|@react-native-reanimated|@react-native-svg|@react-native-gesture-handler|@react-native-material|@react-native-google-signin|@react-native-device-info|@react-native-camera|@react-native-image-picker|@react-native-share|@react-native-screens|@react-native-modal|@react-native-picker|@react-native-community/async-storage|@react-native-community/netinfo|@react-native-community/viewpager|@react-native-community/slider|@react-native-community/datetimepicker|@react-native-community/cameraroll|@react-native-community/checkbox|@react-native-community/progress-bar-android|@react-native-community/progress-view|@react-native-community/push-notification-ios|@react-native-community/toolbar-android|@react-native-community/viewpager|@react-native-community/webview|@react-native-community/segmented-control)"
+    ],
+    "moduleFileExtensions": [
+      "ts",
+      "tsx",
+      "js",
+      "jsx",
+      "json",
+      "node"
+    ]
+  }
 }
